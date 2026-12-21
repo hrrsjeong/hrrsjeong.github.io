@@ -42,11 +42,14 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-the-jeong-lab-officially-opens-its-doors",
-          title: 'The Jeong Lab officially opens its doors.',
+            },},{id: "news-the-jeong-lab-started-at-gist",
+          title: 'The Jeong Lab started at GIST.',
           description: "",
           section: "News",},{id: "news-강동균-류다영-and-이영서-join-the-jeong-lab-as-undergraduate-researchers-welcome-to-the-lab",
           title: '강동균, 류다영, and 이영서 join the Jeong Lab as undergraduate researchers. Welcome to...',
+          description: "",
+          section: "News",},{id: "news-our-lab-was-selected-for-the-gist-innocore-program-supported-by-the-ministry-of-science-and-ict-msit",
+          title: 'Our lab was selected for the GIST InnoCORE Program supported by the Ministry...',
           description: "",
           section: "News",},{id: "news-dr-jaewoong-lee-joins-the-jeong-lab-as-a-postdoctoral-researcher-welcome",
           title: 'Dr. Jaewoong Lee joins the Jeong Lab as a postdoctoral researcher. Welcome!',
@@ -62,6 +65,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-our-lab-was-selected-for-the-kisti-national-supercomputer-no-6-hangang-r-amp-amp-d-innovation-program-securing-nvidia-gh200-gpu-and-large-scale-cpu-computing-resources",
           title: 'Our lab was selected for the KISTI National Supercomputer No. 6 (Hangang) R&amp;amp;amp;D...',
+          description: "",
+          section: "News",},{id: "news-our-lab-joined-the-national-research-foundation-of-korea-nrf-innovation-research-center-irc-program",
+          title: 'Our lab joined the National Research Foundation of Korea (NRF) Innovation Research Center...',
           description: "",
           section: "News",},{
         id: 'social-github',
