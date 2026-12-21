@@ -731,7 +731,7 @@ _styles: |
 
   <ol class="home-news-list">
     {% assign recent_news = site.news | sort: 'date' | reverse %}
-    {% for item in recent_news limit: 6 %}
+    {% for item in recent_news limit: 10 %}
       <li class="home-news-item">
         <time class="home-news-date" datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: '%m/%d/%Y' }}</time>
         <div class="home-news-copy">{{ item.content | remove: '<p>' | remove: '</p>' | strip }}</div>

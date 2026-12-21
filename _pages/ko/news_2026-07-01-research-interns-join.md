@@ -4,7 +4,7 @@ permalink: /ko/news/2026-07-01-research-interns-join/
 translation_of: /news/2026-07-01-research-interns-join/
 lang: ko
 title: 학부 연구생 합류
-date: 2026-07-01 09:00:00-0700
+date: 2026-07-01 09:00:00+0900
 related_posts: false
 ---
 
